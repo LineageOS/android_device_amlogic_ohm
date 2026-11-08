@@ -1,6 +1,10 @@
 ## All blobs from this list, unless pinned and noted as otherwise,
 ## are from onn/jarvis/SNA:14/URO4.260304.011.B1/15051976:user/release-keys.
 
+## Audio
+odm/lib/libHwAudio_dcvdec.so
+odm/lib/libHwAudio_dtshd.so
+
 ## Bluetooth
 vendor/etc/bluetooth/qca6174/ar3k/nvm_tlv_3.2.bin
 vendor/etc/bluetooth/qca6174/ar3k/rampatch_tlv_3.2.tlv
