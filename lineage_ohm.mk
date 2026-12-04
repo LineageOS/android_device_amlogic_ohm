@@ -25,6 +25,6 @@ PRODUCT_MODEL := ADT-4
 PRODUCT_NAME := lineage_ohm
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="jarvis-user 14 URO4.260304.011.B1 15051976 release-keys" \
-    BuildFingerprint=onn/jarvis/SNA:14/URO4.260304.011.B1/15051976:user/release-keys \
+    BuildDesc="jarvis-user 14 URO4.260304.092 16202347 release-keys" \
+    BuildFingerprint=onn/jarvis/SNA:14/URO4.260304.092/16202347:user/release-keys \
     SystemName=ohm
