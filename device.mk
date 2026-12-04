@@ -23,6 +23,10 @@ PRODUCT_PACKAGES += \
 ## Platform
 TARGET_AMLOGIC_SOC := sc2
 
+## Settings
+PRODUCT_PACKAGES += \
+    TvSettingsOverlayTarget
+
 ## Soong Namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- True if the device has a built in speaker. -->
+    <bool name="config_volume_change">true</bool>
+
+    <!-- Name of the device. -->
+    <string name="config_device_name">Onboard Device Speaker</string>
+
+    <!-- Default volume of the device. -->
+    <string name="config_default_device_volume">0.6</string>
+</resources>
